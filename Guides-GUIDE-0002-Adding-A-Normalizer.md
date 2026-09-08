@@ -55,4 +55,4 @@ Add a `CHANGELOG.md` entry under `## [Unreleased]`, and update [SPEC-0001](Speci
 
 ## Never do this
 
-**Do not change a published policy's output.** Adding a rule, however clearly an improvement, changes the canonical bytes and orphans every token already derived under that policy. It is always a new policy version, and it needs an [ADR](https://github.com/aughtone/aughtone-normalize/blob/HEAD/docs/knowledge/decisions) first.
+**Do not change a published policy's output.** Adding a rule, however clearly an improvement, changes the canonical bytes and orphans every token already derived under that policy. It is always a new policy version, and it needs an [ADR](Decisions) first.
