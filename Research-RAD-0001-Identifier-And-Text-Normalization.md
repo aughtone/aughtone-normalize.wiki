@@ -55,7 +55,7 @@ Build the suite as the family of modules described in [SPEC-0001](Specifications
 1. ~~**Publish `0.0.1`**~~ — **done, 2026-09-08.** `io.github.aughtone.normalize:email:0.0.1` and `:common:0.0.1` are on Maven Central.
 2. **Build `:unicode`** — NFC/NFD/NFKC/NFKD, domain and punycode, confusables. This is where the vendor-versus-generate question and the delta-table design get realized, and it is the largest single piece of work remaining.
 3. **Build `:phone`** on `aughtone-phonenumber`, which is already published.
-4. **Add the remaining no-table normalizers** as their own modules — credit-card/PAN and IBAN, IPv6 and hostname, slug, username/handle. Slug is the odd one: slugging usually transliterates, which is lossy, so it wants its own policy family rather than sitting beside the byte-stable ones.
+4. **Add the remaining normalizers** — the full list, with the issue tracking each, is the roster in [SPEC-0001](Specifications-SPEC-0001-Normalization-Suite#normalizer-roster). Slug is the odd one: slugging usually transliterates, which is lossy and table-driven, so it may not be a no-table module at all and may not belong in an identity suite.
 
 **What would change the answer:** a Unicode release that modifies rather than adds a mapping would break the additive-delta assumption and force a rethink of the packaging. A standards-track specification for provider-level address equivalence would reopen the provider-rules question — but only a standard would, not a provider's own documentation.
 
