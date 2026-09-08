@@ -1,4 +1,4 @@
-# Supplying a region to the phone normalizer
+# Phone region policies
 
 ADR-0001 · 2026-09-08 · Status: accepted
 Keywords: E.164 needs a country code, national format phone number, default region, which country does 555-1234 belong to, why not a third parameter, phone policy identity, guessed country code, normalizePhone signature

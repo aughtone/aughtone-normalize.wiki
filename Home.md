@@ -1,4 +1,4 @@
-# Aughtone Normalize Knowledge Base
+# Aught One Normalize
 
 The project's durable knowledge: why the canonical forms are shaped the way they are, what the modules promise, and how to work on them. Anything with a status that will someday be "done" is a tracker issue instead — see [WORKFLOW.md](https://github.com/aughtone/aughtone-normalize/blob/HEAD/WORKFLOW.md).
 

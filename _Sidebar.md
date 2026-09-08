@@ -2,14 +2,14 @@
 **[Home](Home)**
 
 - **[Architecture Decision Records](Decisions)**
-  - [Supplying a region to the phone normalizer](Decisions-ADR-0001-Supplying-A-Region-To-The-Phone-Normalizer)
-  - [Generating the Unicode tables rather than vendoring them](Decisions-ADR-0002-Generating-The-Unicode-Tables)
+  - [Phone region policies](Decisions-ADR-0001-Supplying-A-Region-To-The-Phone-Normalizer)
+  - [Generating the Unicode tables](Decisions-ADR-0002-Generating-The-Unicode-Tables)
 - **[Developer Guides](Guides)**
   - [Getting Started](Guides-GUIDE-0001-Getting-Started)
   - [Adding a Normalizer](Guides-GUIDE-0002-Adding-A-Normalizer)
   - [Publishing a Release](Guides-GUIDE-0003-Publishing)
 - **[Research](Research)**
-  - [Normalizing identifiers for blind matching](Research-RAD-0001-Identifier-And-Text-Normalization)
+  - [Normalizing for blind matching](Research-RAD-0001-Identifier-And-Text-Normalization)
 - **[Specifications](Specifications)**
   - [Normalization Suite Structure](Specifications-SPEC-0001-Normalization-Suite)
   - [Kotlin Multiplatform Conventions](Specifications-SPEC-0002-Kmp-Conventions)

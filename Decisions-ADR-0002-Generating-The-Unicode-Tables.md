@@ -1,4 +1,4 @@
-# Generating the Unicode tables rather than vendoring them
+# Generating the Unicode tables
 
 ADR-0002 · 2026-09-08 · Status: accepted
 Keywords: NFC implementation, where do the Unicode tables come from, why not use an existing normalization library, UCD, NormalizationTest.txt, delta packaging, Unicode version drift, bundle size wasmJs, ICU4J, kuri

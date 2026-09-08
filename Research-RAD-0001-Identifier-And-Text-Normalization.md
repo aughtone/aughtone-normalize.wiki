@@ -1,4 +1,4 @@
-# Normalizing identifiers for blind matching
+# Normalizing for blind matching
 
 RAD-0001 · 2026-09-07 · status: recommended
 Keywords: same email hashes differently on iOS and Android, blind tokenization, breach-safe token, why not NFC, why not java.text.Normalizer, Gmail dots and plus addressing, IDNA ToASCII, Unicode version drift, canonical email, hash mismatch across app versions, why not libphonenumber for this
