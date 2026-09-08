@@ -9,4 +9,4 @@ Start with [How This Documentation Works](https://github.com/aughtone/aughtone-n
 - **[Research](Research)** — investigations and designs still being worked out.
 - **[Developer Guides](Guides)** — how to build, extend and release this project.
 
-The governing constraint runs through all of it: **the same input must produce the same canonical bytes, on any platform, at any time.** A consumer hashes a canonical form and discards the original, so a one-byte difference is an undetectable, unrecoverable miss. Read [Normalization Suite Structure](Specifications-SPEC-0001-Normalization-Suite) before changing anything that can reach a canonical string.
+The governing constraint runs through all of it: **the same input must produce the same canonical bytes, on any platform, at any time.** A consumer hashes a canonical form and discards the original, so a one-byte difference is an undetectable, unrecoverable miss. Read [Normalization Suite Structure](Specifications-DOC-0001-Normalization-Suite) before changing anything that can reach a canonical string.

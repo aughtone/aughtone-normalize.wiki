@@ -5,11 +5,16 @@
   - [Phone region policies](Decisions-ADR-0001-Supplying-A-Region-To-The-Phone-Normalizer)
   - [Generating the Unicode tables](Decisions-ADR-0002-Generating-The-Unicode-Tables)
 - **[Developer Guides](Guides)**
-  - [Getting Started](Guides-GUIDE-0001-Getting-Started)
-  - [Adding a Normalizer](Guides-GUIDE-0002-Adding-A-Normalizer)
-  - [Publishing a Release](Guides-GUIDE-0003-Publishing)
+  - [Getting Started](Guides-DOC-0003-Getting-Started)
+  - [Adding a Normalizer](Guides-DOC-0004-Adding-A-Normalizer)
+  - [Publishing a Release](Guides-DOC-0005-Publishing)
+  - [GUIDE 0001 Getting Started](Guides-GUIDE-0001-Getting-Started)
+  - [GUIDE 0002 Adding A Normalizer](Guides-GUIDE-0002-Adding-A-Normalizer)
+  - [GUIDE 0003 Publishing](Guides-GUIDE-0003-Publishing)
 - **[Research](Research)**
   - [Normalizing for blind matching](Research-RAD-0001-Identifier-And-Text-Normalization)
 - **[Specifications](Specifications)**
-  - [Normalization Suite Structure](Specifications-SPEC-0001-Normalization-Suite)
-  - [Kotlin Multiplatform Conventions](Specifications-SPEC-0002-Kmp-Conventions)
+  - [Normalization Suite Structure](Specifications-DOC-0001-Normalization-Suite)
+  - [Kotlin Multiplatform Conventions](Specifications-DOC-0002-Kmp-Conventions)
+  - [SPEC 0001 Normalization Suite](Specifications-SPEC-0001-Normalization-Suite)
+  - [SPEC 0002 Kmp Conventions](Specifications-SPEC-0002-Kmp-Conventions)
