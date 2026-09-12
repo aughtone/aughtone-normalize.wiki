@@ -4,10 +4,15 @@
 - **[Architecture Decision Records](Decisions)**
   - [Phone region policies](Decisions-ADR-0001-Supplying-A-Region-To-The-Phone-Normalizer)
   - [Generating the Unicode tables](Decisions-ADR-0002-Generating-The-Unicode-Tables)
+  - [Bundling modules by weight](Decisions-ADR-0003-Bundling-Modules-By-Weight)
 - **[Developer Guides](Guides)**
   - [Getting Started](Guides-DOC-0003-Getting-Started)
   - [Adding a Normalizer](Guides-DOC-0004-Adding-A-Normalizer)
   - [Publishing a Release](Guides-DOC-0005-Publishing)
+  - [Regenerating the Unicode Tables](Guides-DOC-0006-Regenerating-The-Unicode-Tables)
+- **[Reference](Reference)**
+  - **[Out of Scope](Reference-Out-Of-Scope)**
+    - [Slug Normalization](Reference-Out-Of-Scope-Slug-Normalization)
 - **[Research](Research)**
   - [Normalizing for blind matching](Research-RAD-0001-Identifier-And-Text-Normalization)
 - **[Specifications](Specifications)**
