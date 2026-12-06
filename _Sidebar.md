@@ -5,6 +5,7 @@
   - [Phone region policies](Decisions-ADR-0001-Supplying-A-Region-To-The-Phone-Normalizer)
   - [Generating the Unicode tables](Decisions-ADR-0002-Generating-The-Unicode-Tables)
   - [Bundling modules by weight](Decisions-ADR-0003-Bundling-Modules-By-Weight)
+  - [Publishing the pinned Unicode properties](Decisions-ADR-0004-Publishing-The-Pinned-Unicode-Properties)
 - **[Developer Guides](Guides)**
   - [Getting Started](Guides-DOC-0003-Getting-Started)
   - [Adding a Normalizer](Guides-DOC-0004-Adding-A-Normalizer)
