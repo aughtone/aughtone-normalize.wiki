@@ -2,20 +2,24 @@
 **[Home](Home)**
 
 - **[Architecture Decision Records](Decisions)**
-  - [Phone region policies](Decisions-ADR-0001-Supplying-A-Region-To-The-Phone-Normalizer)
-  - [Generating the Unicode tables](Decisions-ADR-0002-Generating-The-Unicode-Tables)
-  - [Bundling modules by weight](Decisions-ADR-0003-Bundling-Modules-By-Weight)
-  - [Publishing the pinned Unicode properties](Decisions-ADR-0004-Publishing-The-Pinned-Unicode-Properties)
+  - [Phone region policies](Decisions-Supplying-A-Region-To-The-Phone-Normalizer)
+  - [Generating the Unicode tables](Decisions-Generating-The-Unicode-Tables)
+  - [Bundling modules by weight](Decisions-Bundling-Modules-By-Weight)
+  - [Publishing the pinned Unicode properties](Decisions-Publishing-The-Pinned-Unicode-Properties)
+  - [Making every text policy idempotent](Decisions-Making-Every-Text-Policy-Idempotent)
+  - [Folding text for search](Decisions-Folding-Text-For-Search)
 - **[Developer Guides](Guides)**
-  - [Getting Started](Guides-DOC-0003-Getting-Started)
-  - [Adding a Normalizer](Guides-DOC-0004-Adding-A-Normalizer)
-  - [Publishing a Release](Guides-DOC-0005-Publishing)
-  - [Regenerating the Unicode Tables](Guides-DOC-0006-Regenerating-The-Unicode-Tables)
+  - [Getting Started](Guides-Getting-Started)
+  - [Adding a Normalizer](Guides-Adding-A-Normalizer)
+  - [Publishing a Release](Guides-Publishing)
+  - [Regenerating the Unicode Tables](Guides-Regenerating-The-Unicode-Tables)
 - **[Reference](Reference)**
   - **[Out of Scope](Reference-Out-Of-Scope)**
     - [Slug Normalization](Reference-Out-Of-Scope-Slug-Normalization)
 - **[Research](Research)**
-  - [Normalizing for blind matching](Research-RAD-0001-Identifier-And-Text-Normalization)
+  - [Normalizing for blind matching](Research-Identifier-And-Text-Normalization)
+  - [Folding text for search](Research-Folding-Text-For-Search)
+  - [Making text policies fast without giving up idempotence](Research-Text-Policy-Performance)
 - **[Specifications](Specifications)**
-  - [Normalization Suite Structure](Specifications-DOC-0001-Normalization-Suite)
-  - [Kotlin Multiplatform Conventions](Specifications-DOC-0002-Kmp-Conventions)
+  - [Normalization Suite Structure](Specifications-Normalization-Suite)
+  - [Kotlin Multiplatform Conventions](Specifications-Kmp-Conventions)
